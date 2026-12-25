@@ -110,6 +110,14 @@ Designed a complete dual-channel temperature-monitoring system in **Verilog HDL*
   <img src="https://streak-stats.demolab.com?user=transparent777&hide_border=true&background=00000000&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE&sideLabels=64748B&dates=64748B&currStreakNum=8B5CF6&sideNums=8B5CF6" alt="transparent777 contribution streak" />
 </p>
 
+## Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/transparent777/transparent777/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/transparent777/transparent777/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/transparent777/transparent777/output/github-contribution-grid-snake.svg" alt="Snake animation generated from transparent777's GitHub contributions" width="100%" />
+</picture>
+
 ## Connect
 
 <p>
